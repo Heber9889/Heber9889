@@ -2,7 +2,7 @@
 <section>
 <h1 align="center"> :rocket: Sejam Bem Vindos 👋 </h1>
 
-<h2> Aqui se encontra meus estudos com a linguagem python </h2>
+<h2> hello world Aqui se encontra meus estudos com a linguagem python </h2>
 <h2> estudos linux </h2>
 <h2> E segurança da informação focado em pentest e pesquisa de falhas </h2>
 <h2> fique a vontate, para emplementar </h2>
