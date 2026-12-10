@@ -8,7 +8,7 @@
 <h2> fique a vontate, para emplementar </h2>
 <h2> que possa servir para a aprendizagem </h2>
 <h2> qualquer duvida pode estar entrando em contato comigo por email </h2>
-<h2> ou atraves das minhas redes sociais </h2>
+<h2> ou atraves das minhas redes sociais comentario </h2>
 </section>
 <hr>
 <hr>
