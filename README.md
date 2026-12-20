@@ -11,3 +11,36 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Heber9889&style=for-the-badge&color=00FF41&label=PROFILE+VIEWS)
 
 </div>
+ ---
+
+## ⚔️ Skills & Arsenal
+
+<div align="center">
+
+### 🔵 DFIR & Cyber Defense
+![Autopsy](https://img.shields.io/badge/Autopsy-00599C?style=for-the-badge&logo=autopsy&logoColor=white)
+![Volatility](https://img.shields.io/badge/Volatility-2D2D2D?style=for-the-badge&logo=volatility&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Velociraptor](https://img.shields.io/badge/Velociraptor-FF6600?style=for-the-badge&logo=velociraptor&logoColor=white)
+![TheHive](https://img.shields.io/badge/TheHive-FFCC00?style=for-the-badge&logo=thehive&logoColor=black)
+
+### 🎯 Threat Intelligence & Hunting
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-FF0000?style=for-the-badge&logo=mitre&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![OpenCTI](https://img.shields.io/badge/OpenCTI-4A154B?style=for-the-badge&logo=opencti&logoColor=white)
+![YARA](https://img.shields.io/badge/YARA-228B22?style=for-the-badge&logo=yara&logoColor=white)
+![Sigma](https://img.shields.io/badge/Sigma-003366?style=for-the-badge&logo=sigma&logoColor=white)
+
+### 💻 Languages & Scripting
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![KQL](https://img.shields.io/badge/KQL-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+
+### ☁️ Cloud & Infrastructure
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
