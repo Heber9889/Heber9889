@@ -44,3 +44,21 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/🌐_Heber9889.com-Visit_Now-00FF41?style=for-the-badge)]()
+
+> *"The quieter you become, the more you are able to hear."* — Kali Linux
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=80&section=footer&fontColor=00FF41" />
+</div>
