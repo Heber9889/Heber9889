@@ -14,6 +14,22 @@
 
 ---
 
+## 🛡️ About Me
+
+'''bash
+┌──(Heber9889㉿kali)-[~]
+└─$ whoami
+
+  Name    : Heber souza
+  Role    : Cybersecurity Student
+  Focus   : DFIR | Cyber Defense | Threat Intelligence | Threat Hunting
+  Status  : 🔴 Working on secret cyber defense project...
+  Learning: Shell Script & Advanced Threat Hunting Techniques
+  Contact : https://Heber9889.com
+```
+
+---
+
 ## 🌐 Connect With Me
 
 <div align="center">
