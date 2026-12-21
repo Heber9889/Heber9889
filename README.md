@@ -27,6 +27,15 @@
   Learning: Shell Script & Advanced Threat Hunting Techniques
   Contact : https://Heber9889.com
 ```
+---
+
+## 🎯 Current Mission
+
+```
+[████████████░░░░░░░░] 60% — 🔐 Secret Cyber Defense Project
+[████████░░░░░░░░░░░░] 40% — 🐚 Mastering Shell Scripting
+[██████████████░░░░░░] 70% — 📖 Writing my Cyber Threat Hunting Book
+```
 
 ---
 
