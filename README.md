@@ -16,7 +16,7 @@
 
 ## 🛡️ About Me
 
-'''bash
+```bash
 ┌──(Heber9889㉿kali)-[~]
 └─$ whoami
 
